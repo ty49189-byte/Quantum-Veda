@@ -1,0 +1,56 @@
+[
+  {
+    "id": "earth-space-science-part-1",
+    "mediaType": "Video",
+    "title": "Earth and Space Science 101 | Part 1",
+    "excerpt": "An introduction to Earth and Space Science covering the origin of the universe and the formation of our solar system.",
+    "topic": "Earth and Space Science",
+    "publishedDate": "2026-06-12",
+    "url": "https://youtu.be/wzkQQppztDM?si=qTHDPlhOexcFqatF"
+  },
+  {
+    "id": "earth-space-science-part-2",
+    "mediaType": "Video",
+    "title": "Earth and Space Science 101 | Part 2",
+    "excerpt": "Continuation of the Earth and Space Science series, exploring Earth's evolution, geology, and planetary science.",
+    "topic": "Earth and Space Science",
+    "publishedDate": "2026-07-12",
+    "url": "https://youtu.be/E2fakNVBojw?si=AK1KVMwRgdCeFBzJ"
+  },
+  {
+    "id": "earth-space-science-webinar",
+    "mediaType": "Video",
+    "title": "Earth and Space Science 101 | Complete Webinar",
+    "excerpt": "Watch the complete Earth and Space Science webinar featuring all key concepts from the lecture series.",
+    "topic": "Earth and Space Science",
+    "publishedDate": "2026-08-05",
+    "url": "https://youtu.be/QkpEM1We6qs?si=EyJDhdAUHXKFCK-m"
+  },
+  {
+  "id": "black-holes-systematic-functioning",
+  "mediaType": "Article",
+  "title": "Black Holes and Their Systematic Functioning",
+  "excerpt": "An introductory article explaining the formation, structure, event horizon, singularity, and physical behavior of black holes using modern astrophysical concepts.",
+  "topic": "Astrophysics",
+  "publishedDate": "2026-07-25",
+  "url": "https://drive.google.com/file/d/1fbZ6EDp-Rx5BF_gOkR6d6MGzDmUdPV9k/view?usp=drive_link"
+},
+{
+  "id": "space-debris-threats",
+  "mediaType": "Article",
+  "title": "Space Debris and Its Threats",
+  "excerpt": "An overview of orbital debris, its impact on satellites and human spaceflight, and the technologies being developed for debris mitigation and removal.",
+  "topic": "Space Sustainability",
+  "publishedDate": "2026-08-01",
+  "url": "https://drive.google.com/file/d/1JgBTUi10J9yLkspVrEj1xSNZDl3foj1q/view?usp=drive_link"
+},
+{
+  "id": "philosophy-birth-giver-science",
+  "mediaType": "Article",
+  "title": "Philosophy: The Birth Giver to Science",
+  "excerpt": "Exploring how philosophical inquiry laid the foundations of scientific thinking, influencing centuries of discoveries and technological advancement.",
+  "topic": "History of Science",
+  "publishedDate": "2026-08-10",
+  "url": "https://drive.google.com/file/d/1nY7gy6WvVP3gMYwudBY8Iyn7y5EMe7nd/view?usp=drive_link"
+}
+]

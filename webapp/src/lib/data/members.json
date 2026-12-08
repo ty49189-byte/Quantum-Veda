@@ -1,0 +1,237 @@
+[
+  {
+    "id": "TQV001",
+    "name": "Satvik",
+    "role": "Founder & Director",
+    "category": "Leadership",
+    "bio": "Founder and Director responsible for the strategic vision, leadership, and overall direction of Quantum Veda's initiatives.",
+    "focus": "Strategic vision, leadership, and overall organizational direction.",
+    "linkedinUrl": "https://www.linkedin.com/in/satvik-yadav-683616426/",
+    "image": "/images/team/satvik.jpg"
+  },
+  {
+    "id": "TQV005",
+    "name": "Kartik Topwal",
+    "role": "Co-founder & COO",
+    "category": "Leadership",
+    "bio": "Co-founder and Chief Operating Officer supporting the development, coordination, and execution of Quantum Veda's initiatives.",
+    "focus": "Executive leadership, operational management, team coordination, and project execution.",
+    "linkedinUrl": "https://www.linkedin.com/in/kartik-topwal-761a242a6/"
+  },
+  {
+    "id": "TQV003",
+    "name": "Tarun",
+    "role": "CTO",
+    "category": "Leadership",
+    "bio": "Avionics Engineer and Chief Technology Officer working on the technical direction of Quantum Veda, with a focus on avionics, embedded systems, and aerospace technology.",
+    "focus": "Avionics engineering, embedded systems, flight computers, aerospace technology, and technical strategy.",
+    "linkedinUrl": "https://www.linkedin.com/in/tarun-yadav-3920b923a/"
+  },
+  {
+    "id": "TQV026",
+    "name": "Krishna",
+    "role": "Head Research & Education",
+    "category": "Leadership",
+    "bio": "Research-focused lead responsible for coordinating articles and review-paper initiatives across Quantum Veda's technical and scientific activities.",
+    "focus": "Scientific writing, literature review, research communication, and technical documentation.",
+    "linkedinUrl": "https://www.linkedin.com/in/krishna-s-kamath-3920b923a/"
+  },
+  {
+    "id": "TQV018",
+    "name": "Shivraj",
+    "role": "Managing Director (MD)",
+    "category": "Leadership",
+    "bio": "Management officer supporting organizational operations, coordination, and execution of team initiatives.",
+    "focus": "Operations management, coordination, planning, and execution.",
+    "linkedinUrl": "https://www.linkedin.com/in/shivraj-singh-1671463aa/"
+  },
+  {
+    "id": "TQV006",
+    "name": "Yashika",
+    "role": "Foundational Team Member & Head of Decisions",
+    "category": "Leadership",
+    "bio": "Foundational team member responsible for supporting key organizational decisions and contributing to the strategic direction of the team.",
+    "focus": "Strategic decision-making, leadership coordination, and organizational development.",
+    "linkedinUrl": "https://www.linkedin.com/in/yashika-4aaa793b6/"
+  },
+  {
+    "id": "TQV010",
+    "name": "Aditya",
+    "role": "Technical Lead",
+    "category": "Technical",
+    "bio": "Technical lead contributing to engineering development and coordinating technical tasks across Quantum Veda's projects.",
+    "focus": "Technical development, engineering coordination, and project implementation.",
+    "linkedinUrl": "https://www.linkedin.com/in/aditya-thakur-a98818288/"
+  },
+  {
+    "id": "TQV011",
+    "name": "Geeshu",
+    "role": "Course Specialist",
+    "category": "Research",
+    "bio": "Course specialist contributing to the development and refinement of educational programs and technical learning resources.",
+    "focus": "Course development, technical education, and learning resources.",
+    "linkedinUrl": "https://www.linkedin.com/in/geeshu-bansal-31514936a/"
+  },
+  {
+    "id": "TQV012",
+    "name": "Hiresh",
+    "role": "Website Developer",
+    "category": "Technical",
+    "bio": "Website developer responsible for building and maintaining Quantum Veda's digital presence and web-based platforms.",
+    "focus": "Web development, frontend systems, backend integration, and digital platforms.",
+    "linkedinUrl": "https://www.linkedin.com/in/hiresh-goyal-791890321/"
+  },
+  {
+    "id": "TQV000",
+    "name": "Tarun",
+    "role": "Website Developer",
+    "category": "Technical",
+    "bio": "Lead Developer responsible for engineering and maintaining the Quantum Veda digital platform.",
+    "focus": "Web Development, UI/UX Engineering, and Technical Infrastructure.",
+    "linkedinUrl": "https://www.linkedin.com/company/thequantumveda"
+  },
+  {
+    "id": "TQV013",
+    "name": "Kartikay",
+    "role": "Ground Staff Management",
+    "category": "Ground Staff",
+    "bio": "Supports ground operations and operational coordination associated with Quantum Veda's aerospace activities.",
+    "focus": "Ground operations, logistics, operational support, and coordination.",
+    "linkedinUrl": "#"
+  },
+  {
+    "id": "TQV014",
+    "name": "Naitik",
+    "role": "Avionics Engineer",
+    "category": "Technical",
+    "bio": "Avionics developer contributing to the development and testing of electronic systems used in Quantum Veda's aerospace projects.",
+    "focus": "Avionics systems, embedded electronics, sensor integration, and testing.",
+    "linkedinUrl": "https://www.linkedin.com/in/naitik-maheshwari-b1b61a317/"
+  },
+  {
+    "id": "TQV016",
+    "name": "Neelisha",
+    "role": "Content Video Developer",
+    "category": "Content",
+    "bio": "Content video developer creating visual media to communicate Quantum Veda's projects, educational initiatives, and technical work.",
+    "focus": "Video production, visual storytelling, educational media, and project communication.",
+    "linkedinUrl": "https://www.linkedin.com/in/neelisha/"
+  },
+  {
+    "id": "TQV040",
+    "name": "Ruchika",
+    "role": "Lead Engineer",
+    "category": "Technical",
+    "bio": "Lead Engineer driving core engineering architecture, technical execution, and development across Quantum Veda's aerospace and simulation systems.",
+    "focus": "Engineering leadership, system architecture, technical development, and execution.",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV029",
+    "name": "Ankita",
+    "role": "Video Creator",
+    "category": "Content",
+    "bio": "Video creator producing visual content to communicate Quantum Veda's projects, activities, and educational initiatives.",
+    "focus": "Video creation, visual storytelling, editing, and digital communication.",
+    "linkedinUrl": "https://www.linkedin.com/in/ankita-kumari-246114360/"
+  },
+  {
+    "id": "TQV030",
+    "name": "Anannya M",
+    "role": "Researcher",
+    "category": "Research",
+    "bio": "Researcher contributing to the engineering and development activities across Quantum Veda's technical projects.",
+    "focus": "Research, technical development, and testing.",
+    "linkedinUrl": "https://www.linkedin.com/in/ananyaa-m-b52b7b34a/"
+  },
+  {
+    "id": "TQV031",
+    "name": "Adrija",
+    "role": "Content Creator",
+    "category": "Content",
+    "bio": "Contributes to Quantum Veda through visual content creation and educational storytelling.",
+    "focus": "Video production, brand communication, and educational content.",
+    "linkedinUrl": "https://www.linkedin.com/in/adrija-das-a9a4a4378/"
+  },
+  {
+    "id": "TQV033",
+    "name": "Shatakshita",
+    "role": "Content Creator",
+    "category": "Content",
+    "bio": "Content writer responsible for developing clear and engaging written material for Quantum Veda's educational and public-facing initiatives.",
+    "focus": "Educational content, technical communication, and written storytelling.",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV034",
+    "name": "Lavish",
+    "role": "Editor",
+    "category": "Creative and publication",
+    "bio": "Editor for Creative and Publication Cell.",
+    "focus": "Content editing and publication.",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV035",
+    "name": "Shitij",
+    "role": "Ground Staff",
+    "category": "Ground Staff",
+    "bio": "Ground staff member contributing to operations.",
+    "focus": "Ground operations",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV036",
+    "name": "Kashvi",
+    "role": "Head of Creative & Publication Cell",
+    "category": "Creative and publication",
+    "bio": "Leads the creative and publication cell initiatives.",
+    "focus": "Creative direction and publication",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV037",
+    "name": "Arshdeep",
+    "role": "Creative & Publication Cell",
+    "category": "Creative and publication",
+    "bio": "Contributes to creative content and publications.",
+    "focus": "Creative content and publications",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV038",
+    "name": "Khushpreet",
+    "role": "Creative & Publication Cell",
+    "category": "Creative and publication",
+    "bio": "Contributes to creative content and publications.",
+    "focus": "Creative content and publications",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV039",
+    "name": "Kamal",
+    "role": "Educational Outreach",
+    "category": "Education and development",
+    "bio": "Focuses on educational outreach programs.",
+    "focus": "Educational outreach and community engagement",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV041",
+    "name": "Aishwarya",
+    "role": "Education Cell",
+    "category": "Education and development",
+    "bio": "Contributing to educational programs, academic outreach, and technical development initiatives within the education cell.",
+    "focus": "Educational curriculum, student development, outreach programs, and technical workshops.",
+    "linkedinUrl": ""
+  },
+  {
+    "id": "TQV_CFO",
+    "name": "Divyansh Katiyar",
+    "role": "CFO",
+    "category": "Leadership",
+    "bio": "Chief Financial Officer responsible for financial strategy, planning, and organizational growth of Quantum Veda.",
+    "focus": "Financial management, organizational strategy, and long-term growth.",
+    "linkedinUrl": ""
+  }
+]

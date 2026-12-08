@@ -1,0 +1,27 @@
+[
+  {
+    "id": "adv_umakant_pandey",
+    "name": "Mr. Umakant Pandey",
+    "title": "Senior Advisor & Senior Consultant",
+    "domain": "Marketing, Finance & Business",
+    "alumni": "Ex-IIT BHU Alumni",
+    "experience": "18+ Years Corporate Exposure",
+    "image": "/images/advisors/umakant-pandey.jpg",
+    "posterImage": "/images/advisors/umakant-pandey-poster.jpg",
+    "advisoryFocus": [
+      "Business & Enterprise Strategy",
+      "Fundraising & Venture Capital",
+      "Financial Roadmap & Modeling",
+      "Corporate Governance & Scalability",
+      "Strategic Marketing & Ecosystem Growth"
+    ],
+    "bio": "With a strong academic foundation from IIT BHU and over 18 years of corporate experience, Mr. Umakant Pandey brings valuable expertise to our vision of a stronger, smarter, and self-reliant future in space and technology.",
+    "extendedExperience": [
+      "Alumnus of Indian Institute of Technology (BHU) Varanasi with deep technological and analytical grounding.",
+      "Over 18 years of cross-functional leadership spanning corporate finance, institutional governance, market strategy, and enterprise expansion.",
+      "Advises The Quantum Veda on capital allocation, institutional fundraising, strategic partnerships, financial modeling, and corporate roadmaps."
+    ],
+    "motto": "Guiding | Strategizing | Building Together",
+    "quote": "Together for a Greater Tomorrow"
+  }
+]

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+*.env
+.env
+.env.local
+backend/.env
+webapp/.env.local
+admin-panel/.env
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+.vscode/
+.firebase/
+temp/

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "udyam-tatva",
+    "title": "Founder Spotlight: Udyam Tatva",
+    "issuer": "Udyam Tatva",
+    "date": "2026-10",
+    "description": "Satvik Yadav featured as a Founder Spotlight for building The Quantum Veda, empowering 1,000+ learners through aerospace education.",
+    "image": "/images/achievements/udyam-tatva.jpg"
+  },
+  {
+    "id": "ach-001",
+    "title": "Adani Group Appreciation Letter",
+    "description": "A formal commendation and appreciation letter from the Adani Group recognizing the initiative.",
+    "image": "/documents/adani-appreciation-letter.pdf",
+    "date": "2026-08-15",
+    "issuer": "Gautam Adani / Vande Bharatam"
+  },
+  {
+    "id": "ach-002",
+    "title": "International Observe the Moon Night",
+    "description": "Certificate of participation for The Quantum Veda.",
+    "image": "/images/achievements/nasa-cert.jpg",
+    "date": "2025-10-04",
+    "issuer": "NASA"
+  }
+]

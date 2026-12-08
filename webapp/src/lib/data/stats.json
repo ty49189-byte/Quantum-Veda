@@ -1,0 +1,22 @@
+[
+  {
+    "value": "12+",
+    "label": "Expert Sessions",
+    "detail": "Webinars and educational sessions delivered by professors, researchers, and industry professionals."
+  },
+  {
+    "value": "5",
+    "label": "Core Domains",
+    "detail": "Focused on Aerospace, Space Science, Embedded Systems, Rocketry, and Quantum Technologies."
+  },
+  {
+    "value": "4",
+    "label": "Course Lectures",
+    "detail": "Earth and Space Science 101 lecture series designed for aspiring space enthusiasts."
+  },
+  {
+    "value": "100%",
+    "label": "Student Driven",
+    "detail": "Built and operated by passionate students dedicated to advancing aerospace education and innovation."
+  }
+]

@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Events Catalog: Publicly readable; all client-side writes strictly disabled
+    match /events/{eventId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Private events gated content (meeting links, keys): Backend Admin SDK only
+    match /events_private/{eventId} {
+      allow read, write: if false;
+    }
+
+    // Admin credentials: Strictly backend Admin SDK only
+    match /_admin_credentials/{docId} {
+      allow read, write: if false;
+    }
+
+    // Plans Catalog: Publicly readable for live seats & pricing; writes strictly Admin SDK only
+    match /plans/{planId} {
+      allow read: if true;
+      allow write: if false;
+
+      // Plan enrollments: Read restricted strictly to the enrolled user or admin; client writes disabled
+      match /enrollments/{id} {
+        allow read: if request.auth != null && (resource.data.userId == request.auth.uid || request.auth.token.admin == true);
+        allow write: if false;
+      }
+    }
+
+    // Purchases: Users can ONLY read their own purchase records; admins can read all; writes strictly disabled
+    match /purchases/{purchaseId} {
+      allow read: if request.auth != null && (request.auth.uid == resource.data.userId || request.auth.token.admin == true);
+      allow write: if false;
+    }
+
+    // User profiles: Users can ONLY read their own profile; admins can read all; all client-side writes disabled
+    match /users/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow write: if false;
+    }
+
+    // Fallback: Deny all reads and writes to any unspecified documents
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,1753 @@
+﻿{
+  "users": [
+    {
+      "_docId": "13EqEiDcryWyO689NtkElNFuu1X2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocJ5r7zCd38oKqd5390lyyed-dMBFc9GU6E5KHUhNesybR0LyQ=s96-c",
+      "lastLoginAt": "2026-10-15T11:23:17.825Z",
+      "name": "Pratosh Rajput",
+      "email": "rajputpratosh50@gmail.com"
+    },
+    {
+      "_docId": "17IlHP94kQQn8k2EQsZkImm2bN72",
+      "photoURL": "https://lh3.googleusercontent.com/a-/ALV-UjXnGyyaF0sMRQh7OsN8tt2b870X60F1oAVHSeBeA7eTUSX8l46vaVHDZlMbHCXpBR_cRbugmWpYSj6A7Cr5vetvzbJB5Z81Smrc5WF9eyxMfRuexmqTXzDb-OYs_QHbFZtJCW2joAq_J_Vb-5Vbx_hut3EdzxZkJvnFgUnuYvvsBRyxanFbMdu-7aGN0IGgaM1_MAGFn0eBLslhZgl5TAZsjutmRogQ18Jn7QKVPdh5xH510UtQw7eFlYBXP1l7PBAkXpPz7YRHnTHgRso6Qudm-V_0cWBiFwAVGSlUo2x3teC7Oc52DuVbgnyS2UDvshaS_EHYFSsdt0JcVNtA-EKEY29KWwGZtjHNwtZCVZQ4cAEMHMnt5z03iFnNbmxE_a_Z8F-FE8iQQcE230NxPNiC-5MBEjuAu4WLIaPuYbGLDWD7N0Jo39hAm-IYdDApWrwdZaQyU3olMROVa9xQ5pywQx1k3l2nk8anfDvjK1IjgktlzyVsoJA3dxLLkKYkvd9BN8X9LMV3r2Pe5Nt_BfjJK3a02EvjteMdjvT3FcK3LQmQqAkTUxZa455APJK2UMi52rose0tCfHbyrslCbJg2Pgky7t024stzhtNByiR3NtteGZEb3hoqNrauI1r2a36p88zYF6dTPWG78cXa8KyxaHr2RrGaS0f_MffBuJUbeTQdhvC7P_-lMX1rg56H1LKuWAgIE1XRSROe9C4qaAbn1dFkv3-xQ_PldoduMQMesyek6XDDG9kP23-mHG6ozmFepZrFRwc3sc8Di_j6KMvUFDZYcWfbBSlcuQfmoCfFxJwsNpB1WmQVci2WWNudeWE8xyDB9Dqrin_2r6KosJdnP8DsYXomlBTe47lvo3cfQdUcL_odhuUsQ8O_8bI7AFpMcMAAhlETpHQtGlOs4xMNf-hTmtlintcxz5HNwT72RAtUk79T7OaWiv_1bFiUJdQjNVphHEjypyUYPADmX---TdKQTJqdim8FrHnZvLoLpIlgaxobN62yk5uyyI9CeVvCM3hEKrjK-Lm_xkywFCU7pnzsF1lw4yZz62_50w6lJseT3QY8R03j=s96-c",
+      "lastLoginAt": "2026-10-28T11:56:46.910Z",
+      "name": "manan Desai",
+      "email": "manan782@gmail.com"
+    },
+    {
+      "_docId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocJ3p6he08-x8WXNTZfef9YzvVXZMpnAjSZldntBikLTnwt5zgwe=s96-c",
+      "name": "Aashish Mishra",
+      "email": "aashishmishra9265@gmail.com",
+      "createdAt": "2026-10-08T12:53:55.710Z",
+      "phone": "+919265210412",
+      "lastLoginAt": "2026-10-12T12:15:00.212Z",
+      "purchasedPlans": [
+        "builder_no_kit",
+        "innovators",
+        "fellowship"
+      ],
+      "registeredEvents": [
+        "ev-test-01",
+        "ev-gaia-revolution-webinar-2026",
+        "evt_gaia_revolution_2026"
+      ],
+      "activePlanDetails": {
+        "durationMonths": 12,
+        "trackId": "builder",
+        "plans": {
+          "innovators": {
+            "durationMonths": 6,
+            "trackId": "innovators",
+            "planId": "innovators",
+            "expiresAt": "2027-04-10T12:50:03.069Z",
+            "enrolledAt": "2026-10-10T12:50:03.069Z"
+          },
+          "builder_no_kit": {
+            "durationMonths": 12,
+            "trackId": "builder",
+            "planId": "builder_no_kit",
+            "expiresAt": "2027-10-09T18:30:15.871Z",
+            "enrolledAt": "2026-10-09T18:30:15.871Z"
+          }
+        },
+        "innovators": {
+          "durationMonths": 6,
+          "trackId": "innovators",
+          "planId": "innovators",
+          "expiresAt": "2027-04-10T12:50:03.069Z",
+          "enrolledAt": "2026-10-10T12:50:03.069Z"
+        },
+        "builder_no_kit": {
+          "durationMonths": 12,
+          "trackId": "builder",
+          "planId": "builder_no_kit",
+          "expiresAt": "2027-10-09T18:30:15.871Z",
+          "enrolledAt": "2026-10-09T18:30:15.871Z"
+        },
+        "planId": "builder_no_kit",
+        "expiresAt": "2027-10-09T18:30:15.871Z",
+        "enrolledAt": "2026-10-09T18:30:15.871Z"
+      },
+      "updatedAt": "2026-10-29T12:25:45.466Z"
+    },
+    {
+      "_docId": "D57MbkXHkqfZYPHdMFaV6nK8HZy2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocKMSNtS2Luf_v7lNuvZWxLljwUBnkBXEdejLSOPMZ1gQ-ajVtg5=s96-c",
+      "name": "Akshat Akshat",
+      "email": "akshatakshat7032@gmail.com",
+      "lastLoginAt": "2026-10-14T19:08:09.949Z"
+    },
+    {
+      "_docId": "FGgpagDsngShHu0JSiLzNNeX7lH3",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocJuYvBc2TiswvtAQUA6FtNQTEikZI_GYj-5x32AYu3gazsiBA=s96-c",
+      "lastLoginAt": "2026-10-16T07:04:02.238Z",
+      "name": "Harrsad Mahen",
+      "email": "harrsadmahen28@gmail.com"
+    },
+    {
+      "_docId": "HVD7OAM0wSQl3MZfFyiyss00usA2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocITgdNS_BgzrYFOQ9cdWH7ZM-3bnMQIPx9u7alwq7jdmdRZ5-0=s96-c",
+      "lastLoginAt": "2026-10-12T04:09:02.514Z",
+      "name": "Akshara Pal",
+      "email": "aksharapal149@gmail.com"
+    },
+    {
+      "_docId": "HhTlcfOu5meGwjwwp1YBK8IAkyR2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocL_dSaHz16kCX8eoOZiYexo1VLObqkiKKOTDOqs63zjj-xm-R0=s96-c",
+      "name": "Satvik",
+      "email": "satvik2782817@gmail.com",
+      "lastLoginAt": "2026-10-29T10:32:51.893Z"
+    },
+    {
+      "_docId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocIDr-muSasMlJMhTsNTpAOA7UQcsor_1gpJA7o-TK3DsRfrHgQ=s96-c",
+      "name": "Quantum Veda Lead",
+      "email": "lead@quantumveda.in",
+      "createdAt": "2026-10-08T11:57:41.122Z",
+      "purchasedPlans": [
+        "learners"
+      ],
+      "lastLoginAt": "2026-10-24T17:17:09.004Z",
+      "registeredEvents": [
+        "ev-test-gen"
+      ],
+      "activePlanDetails": {
+        "durationMonths": 3,
+        "trackId": "learners",
+        "learners": {
+          "durationMonths": 3,
+          "trackId": "learners",
+          "planId": "learners",
+          "expiresAt": "2027-01-10T03:10:41.308Z",
+          "enrolledAt": "2026-10-10T03:10:41.308Z"
+        },
+        "plans": {
+          "learners": {
+            "durationMonths": 3,
+            "trackId": "learners",
+            "planId": "learners",
+            "expiresAt": "2027-01-10T03:10:41.308Z",
+            "enrolledAt": "2026-10-10T03:10:41.308Z"
+          }
+        },
+        "planId": "learners",
+        "expiresAt": "2027-01-10T03:10:41.308Z",
+        "enrolledAt": "2026-10-10T03:10:41.308Z"
+      },
+      "updatedAt": "2026-10-29T12:25:45.518Z"
+    },
+    {
+      "_docId": "OIk7IZI7hNNsScpaqUApkDvNicO2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocLqaUdrEBRTo_Ku37oGVxfrKPyzuhSe054O1bOgeh5qYxf2BDg=s96-c",
+      "name": "Satvik Yadav",
+      "email": "satvikyadav491@gmail.com",
+      "createdAt": "2026-10-09T18:34:24.599Z",
+      "lastLoginAt": "2026-10-21T13:42:49.778Z"
+    },
+    {
+      "_docId": "OL7c0Df8WCTNd0EmXQJ8NEUqcxd2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocK6qCKJ4_7BHi00XzVgq11Zd29sfmwgVnqY5RlFZSYqKuxefw=s96-c",
+      "name": "Viren Kushwaha",
+      "email": "virenkushwaha910@gmail.com",
+      "registeredEvents": [
+        "ev-test-01"
+      ],
+      "lastLoginAt": "2026-10-10T12:46:25.257Z"
+    },
+    {
+      "_docId": "SSkN7rkkrKd95pQXcHazrmjrb342",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocKpRExLeYBHBcBHAo8MidGAMP-_Sq_rcxleW8eUkp0noCOutA=s96-c",
+      "name": "Aashish Mishra",
+      "email": "aashishmishra6483@gmail.com",
+      "createdAt": "2026-10-08T17:36:25.038Z"
+    },
+    {
+      "_docId": "Wjgs31W3gRUGtc3KbUf37suhGPi1",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocL7xGW2-Fhsc0DdZoGiUwU9gi_t7HqmUA-5iuoppGzD5h_dns8V=s96-c",
+      "name": "Ayush Kumar",
+      "email": "akumarcbr563@gmail.com",
+      "registeredEvents": [
+        "ev-test-gen",
+        "ev-test-01"
+      ],
+      "lastLoginAt": "2026-10-10T11:15:30.617Z"
+    },
+    {
+      "_docId": "YVBr5xOB12MhuUvP8cjDZYdwlk93",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocII9ib4_hBrDTSe_rdnQU3PlX3G3DnQeSZOvCkHjvnWAtWcag=s96-c",
+      "name": "Quzar",
+      "email": "quzarhq@gmail.com",
+      "lastLoginAt": "2026-10-14T18:43:45.624Z"
+    },
+    {
+      "_docId": "ZyRa7iEUZGWm104CRtkL4AYt6Ua2",
+      "createdAt": "2026-10-18T06:20:08.737Z",
+      "role": "tester",
+      "name": "Test Cadet",
+      "registeredEvents": [],
+      "isSeedAccount": true,
+      "email": "test.cadet@quantumveda.in",
+      "photoURL": "",
+      "purchasedPlans": [],
+      "updatedAt": "2026-10-18T07:02:50.185Z",
+      "lastLoginAt": "2026-10-24T17:16:44.831Z"
+    },
+    {
+      "_docId": "aExzf2cKowWcm1ztLuIBpUfPHFx1",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocIivW6scj-K7N6raglbmH3c3BOrsA2V2Ep2dSA1zy7V9jf93oOF=s96-c",
+      "lastLoginAt": "2026-10-14T19:12:46.323Z",
+      "name": "THE QUANTUM VEDA",
+      "email": "thequantumveda42@gmail.com"
+    },
+    {
+      "_docId": "b9H23HVlN4WKZK48x7J2H0dM6rW2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocLUevUIqPOVDVXwfEEm0jkOXJRjA7YkdzrpYcmqTyXIMkQlWPODpQ=s96-c",
+      "lastLoginAt": "2026-10-13T15:59:34.375Z",
+      "name": "KHUSHYAL CHAUHAN",
+      "email": "pc7668646@gmail.com"
+    },
+    {
+      "_docId": "bdtnA2x0zFZAbUzL05IdZ4pnahq2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocL1hWSe_KF8eZh0X9k0VGV_zUwxZGs8mdU7Ov22XtmJMiwG8g=s96-c",
+      "name": "Dinesh Shukla",
+      "email": "dskcil2019@gmail.com",
+      "createdAt": "2026-10-08T12:56:49.760Z"
+    },
+    {
+      "_docId": "nLN5LFolI1P8T0Pzt6RZLgsc2FE3",
+      "createdAt": "2026-10-08T12:00:41.216Z",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocJ1y-VGqWI1eif8_DYV7Car0BmB3QQ1-Oa1MAD754xptxaMrg=s96-c",
+      "name": "Quantum Veda Lead",
+      "email": "lead@quantumveda.in",
+      "registeredEvents": [
+        "ev-test-gen"
+      ],
+      "lastLoginAt": "2026-10-10T11:44:12.819Z"
+    },
+    {
+      "_docId": "r6EnDRyKTEO4cFW55ScRd6wNeL22",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocI9XKCAcT_7Tzy4NEKWgImj87f4RRrP9qCzYh3JuV--6OgvVA=s96-c",
+      "name": "Kartiktopwal",
+      "email": "kartiktopwal007@gmail.com",
+      "registeredEvents": [
+        "ev-test-01"
+      ],
+      "lastLoginAt": "2026-10-14T19:07:38.391Z"
+    }
+  ],
+  "plans": [
+    {
+      "_docId": "builder_no_kit",
+      "durationMonths": 12,
+      "featured": false,
+      "kitIncluded": false,
+      "trackId": "builder",
+      "description": "Full cohort internship and satellite engineering track without hardware shipping.",
+      "title": "Mission Vikram: Builder Program (Digital Track)",
+      "durationLabel": "12 Months (1 Year)",
+      "features": [
+        "All Innovators Program benefits included",
+        "6-Month verified aerospace internship opportunity (min 4 months)",
+        "Direct satellite payload engineering & telemetry development",
+        "Exclusive closed-door engineering webinars with CTO & founders",
+        "Priority consideration for hardware deployment cohort"
+      ],
+      "campaign": {
+        "flashSaleStartsAt": null,
+        "flashSaleExpiresAt": null,
+        "isTimeLimited": false
+      },
+      "id": "builder_no_kit",
+      "pricing": {
+        "earlyBirdLimit": 10,
+        "membersEnrolled": 2,
+        "earlyBirdPrice": 999,
+        "totalCapacity": 50,
+        "regularPrice": 1999,
+        "currency": "INR"
+      },
+      "status": "active",
+      "aliases": [
+        "fellowship",
+        "builder"
+      ],
+      "aliasIds": [
+        "fellowship",
+        "builder"
+      ],
+      "updatedAt": "2026-10-29T12:25:45.568Z"
+    },
+    {
+      "_docId": "builder_with_kit",
+      "durationMonths": 12,
+      "featured": false,
+      "kitIncluded": true,
+      "trackId": "builder",
+      "description": "The complete hands-on satellite builder experience with shipped electronics and lab hardware.",
+      "title": "Mission Vikram: Builder Program (With Hardware Kit)",
+      "durationLabel": "12 Months (1 Year)",
+      "features": [
+        "All Builder Program Digital benefits included",
+        "Physical Quantum Veda Hardware Kit (electronics, sensors & goodies)",
+        "Shipped directly to student location across India",
+        "Hands-on payload integration lab sessions & assembly guides",
+        "6-Month verified research internship opportunity"
+      ],
+      "campaign": {
+        "flashSaleStartsAt": null,
+        "flashSaleExpiresAt": null,
+        "isTimeLimited": false
+      },
+      "id": "builder_with_kit",
+      "pricing": {
+        "earlyBirdLimit": 10,
+        "membersEnrolled": 0,
+        "earlyBirdPrice": 1499,
+        "totalCapacity": 50,
+        "regularPrice": 2299,
+        "currency": "INR"
+      },
+      "status": "active",
+      "updatedAt": "2026-10-24T05:33:39.338Z"
+    },
+    {
+      "_docId": "innovators",
+      "durationMonths": 6,
+      "featured": true,
+      "kitIncluded": false,
+      "trackId": "innovators",
+      "description": "Apply engineering practically on active satellite projects, simulation labs, and hackathons.",
+      "title": "Mission Vikram: Innovators Program",
+      "durationLabel": "6 Months",
+      "features": [
+        "All Learners Program benefits included",
+        "Participate in active satellite projects (e.g. CubeSat, VAYUSAT)",
+        "Letter of Recommendation (LOR) & Impact Certificate",
+        "Monthly aerospace engineering competitions & simulation labs",
+        "Direct technical mentorship and design reviews"
+      ],
+      "campaign": {
+        "flashSaleStartsAt": null,
+        "flashSaleExpiresAt": null,
+        "isTimeLimited": false
+      },
+      "id": "innovators",
+      "pricing": {
+        "earlyBirdLimit": 20,
+        "membersEnrolled": 1,
+        "earlyBirdPrice": 399,
+        "totalCapacity": 100,
+        "regularPrice": 599,
+        "currency": "INR"
+      },
+      "status": "active",
+      "updatedAt": "2026-10-29T12:25:45.614Z"
+    },
+    {
+      "_docId": "learners",
+      "durationMonths": 3,
+      "featured": false,
+      "kitIncluded": false,
+      "trackId": "learners",
+      "description": "Foundational satellite systems, orbital dynamics, and space communication.",
+      "title": "Mission Vikram: Learners Program",
+      "durationLabel": "3 Months",
+      "features": [
+        "2 Webinars per month with aerospace engineers",
+        "Regular quizzes, orbital mechanics assignments & polls",
+        "Verified Certificate in Space Technology & Mission Engineering",
+        "Foundational aerospace skill development curriculum",
+        "Access to exclusive community research channels"
+      ],
+      "campaign": {
+        "flashSaleStartsAt": null,
+        "flashSaleExpiresAt": null,
+        "isTimeLimited": false
+      },
+      "id": "learners",
+      "status": "active",
+      "pricing": {
+        "earlyBirdLimit": 30,
+        "membersEnrolled": 1,
+        "totalCapacity": 150,
+        "currency": "INR",
+        "earlyBirdPrice": 50,
+        "regularPrice": 99
+      },
+      "updatedAt": "2026-10-29T12:25:45.661Z"
+    }
+  ],
+  "events": [
+    {
+      "_docId": "ev-gaia-revolution-webinar-2026",
+      "id": "ev-gaia-revolution-webinar-2026",
+      "summary": "Join our exclusive guest lecture series uncovering the newest view of the Milky Way Galaxy. Register only at INR 39/-",
+      "cost": 39,
+      "format": "Live Webinar",
+      "title": "Mission Vikram Guest Lecture Series: The Gaia Revolution",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Co-Chairperson of IVDA",
+      "location": "Google Meet",
+      "image": "https://iili.io/nVTeiKb.md.jpg",
+      "posterImage": "https://iili.io/nVTeiKb.md.jpg",
+      "date": "2026-10-15T16:00",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin@quantumveda",
+        "lastModified": "2026-10-15T02:26:02.432Z"
+      },
+      "publicMetadata": {
+        "title": "Mission Vikram Guest Lecture Series: The Gaia Revolution",
+        "summary": "Join our exclusive guest lecture series uncovering the newest view of the Milky Way Galaxy. Register only at INR 39/-",
+        "format": "Live Webinar",
+        "speaker": "Co-Chairperson of IVDA",
+        "location": "Google Meet",
+        "posterImage": "https://iili.io/nVTeiKb.md.jpg",
+        "date": "2026-10-15T16:00"
+      },
+      "aliases": [
+        "evt_gaia_revolution_2026"
+      ],
+      "aliasIds": [
+        "evt_gaia_revolution_2026"
+      ],
+      "seatsSold": 1,
+      "pricing": {
+        "currency": "INR",
+        "cost": 39,
+        "isFree": false,
+        "capacity": 100,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "seatsSold": 1
+      },
+      "updatedAt": "2026-10-29T12:25:45.708Z"
+    },
+    {
+      "_docId": "ev-test-01",
+      "date": "2026-10-10T11:50:00.000Z",
+      "summary": "Testing The CMS For Event registration and management pipeline.",
+      "image": "",
+      "cost": 0,
+      "format": "Live webinar",
+      "cmsState": {
+        "createdBy": "admin@quantumveda",
+        "lastModified": "2026-10-10T11:50:00.000Z",
+        "status": "Published"
+      },
+      "posterImage": "",
+      "title": "Testing The CMS For Event",
+      "capacity": 100,
+      "isFree": true,
+      "speaker": "System Test Lead",
+      "location": "Online",
+      "id": "ev-test-01",
+      "seatsSold": 4,
+      "publicMetadata": {
+        "date": "2026-10-10T11:50:00.000Z",
+        "summary": "Testing The CMS For Event registration and management pipeline.",
+        "speaker": "System Test Lead",
+        "format": "Live webinar",
+        "location": "Online",
+        "posterImage": "",
+        "title": "Testing The CMS For Event"
+      },
+      "pricing": {
+        "cost": 0,
+        "isFree": true,
+        "showSoldOut": true,
+        "currency": "INR",
+        "showCapacity": true,
+        "seatsSold": 4,
+        "capacity": 100
+      },
+      "updatedAt": "2026-10-29T12:25:45.801Z"
+    },
+    {
+      "_docId": "ev-test-gen",
+      "date": "2026-10-10T10:00:00.000Z",
+      "summary": "General testing session for platform event management verification.",
+      "image": "",
+      "cost": 0,
+      "format": "Live webinar",
+      "cmsState": {
+        "createdBy": "admin@quantumveda",
+        "lastModified": "2026-10-10T10:00:00.000Z",
+        "status": "Published"
+      },
+      "posterImage": "",
+      "title": "Testing Event Management",
+      "capacity": 100,
+      "isFree": true,
+      "speaker": "System Test Lead",
+      "location": "Online",
+      "id": "ev-test-gen",
+      "publicMetadata": {
+        "date": "2026-10-10T10:00:00.000Z",
+        "summary": "General testing session for platform event management verification.",
+        "speaker": "System Test Lead",
+        "format": "Live webinar",
+        "location": "Online",
+        "posterImage": "",
+        "title": "Testing Event Management"
+      },
+      "seatsSold": 3,
+      "pricing": {
+        "cost": 0,
+        "isFree": true,
+        "showSoldOut": true,
+        "currency": "INR",
+        "showCapacity": true,
+        "capacity": 100,
+        "seatsSold": 3
+      },
+      "updatedAt": "2026-10-29T12:25:45.848Z"
+    },
+    {
+      "_docId": "evt_black_holes_2025",
+      "id": "evt_black_holes_2025",
+      "publicMetadata": {
+        "title": "Black Holes",
+        "summary": "Explore the fascinating physics of black holes, event horizons, singularities, and recent astronomical discoveries.",
+        "date": "2025-10-22",
+        "format": "Live webinar",
+        "speaker": "Professor To Be Announced",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "date": "2025-10-22",
+      "summary": "Explore the fascinating physics of black holes, event horizons, singularities, and recent astronomical discoveries.",
+      "image": "",
+      "cost": 39,
+      "format": "Live webinar",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-10T11:07:30.347Z"
+      },
+      "posterImage": "",
+      "title": "Black Holes",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Professor To Be Announced",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      }
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_1",
+      "id": "evt_earth_space_science_101_lecture_1",
+      "publicMetadata": {
+        "title": "Earth and Space Science 101 - Origin of the Universe and Our Solar System",
+        "summary": "Lecture 1 introducing the origin of the universe, formation of galaxies, stars, and our solar system.",
+        "date": "2025-06-13",
+        "format": "Foundational Course",
+        "speaker": "Ms. Bharti Sharma",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "date": "2025-06-13",
+      "summary": "Lecture 1 introducing the origin of the universe, formation of galaxies, stars, and our solar system.",
+      "image": "",
+      "cost": 39,
+      "format": "Foundational Course",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-10T11:07:54.699Z"
+      },
+      "posterImage": "",
+      "title": "Earth and Space Science 101 - Origin of the Universe and Our Solar System",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Ms. Bharti Sharma",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      }
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_2",
+      "id": "evt_earth_space_science_101_lecture_2",
+      "publicMetadata": {
+        "title": "Earth and Space Science 101 - Evolution of Earth",
+        "summary": "Lecture 2 covering Earth's formation, geological evolution, internal structure, and planetary processes.",
+        "date": "2025-06-21",
+        "format": "Foundational Course",
+        "speaker": "Ms. Bharti Sharma",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "date": "2025-06-21",
+      "summary": "Lecture 2 covering Earth's formation, geological evolution, internal structure, and planetary processes.",
+      "image": "",
+      "cost": 39,
+      "format": "Foundational Course",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-10T11:08:14.285Z"
+      },
+      "posterImage": "",
+      "title": "Earth and Space Science 101 - Evolution of Earth",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Ms. Bharti Sharma",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      }
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_3",
+      "id": "evt_earth_space_science_101_lecture_3",
+      "publicMetadata": {
+        "title": "Earth and Space Science 101 - Moon and Indian Missions",
+        "summary": "Lecture 3 focusing on the Moon, lunar science, Chandrayaan missions, and India's lunar exploration program.",
+        "date": "2025-06-28",
+        "format": "Foundational Course",
+        "speaker": "Ms. Bharti Sharma",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "date": "2025-06-28",
+      "summary": "Lecture 3 focusing on the Moon, lunar science, Chandrayaan missions, and India's lunar exploration program.",
+      "image": "",
+      "cost": 39,
+      "format": "Foundational Course",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-10T11:08:25.714Z"
+      },
+      "posterImage": "",
+      "title": "Earth and Space Science 101 - Moon and Indian Missions",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Ms. Bharti Sharma",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      }
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_4",
+      "id": "evt_earth_space_science_101_lecture_4",
+      "publicMetadata": {
+        "title": "Earth and Space Science 101 - Mars and Indian Missions",
+        "summary": "Lecture 4 discussing Mars, planetary science, and India's Mars Orbiter Mission with future exploration prospects.",
+        "date": "2025-07-08",
+        "format": "Foundational Course",
+        "speaker": "Ms. Bharti Sharma",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "date": "2025-07-08",
+      "summary": "Lecture 4 discussing Mars, planetary science, and India's Mars Orbiter Mission with future exploration prospects.",
+      "image": "",
+      "cost": 39,
+      "format": "Foundational Course",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-10T11:08:37.821Z"
+      },
+      "posterImage": "",
+      "title": "Earth and Space Science 101 - Mars and Indian Missions",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Ms. Bharti Sharma",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      }
+    },
+    {
+      "_docId": "evt_gaia_revolution_2026",
+      "date": "2026-10-15T16:00",
+      "summary": "Join our exclusive guest lecture series uncovering the newest view of the Milky Way Galaxy. Register only at INR 39/-",
+      "image": "https://iili.io/nVTeiKb.md.jpg",
+      "cost": 39,
+      "aliasIds": [
+        "ev-gaia-revolution-webinar-2026"
+      ],
+      "canonicalId": "ev-gaia-revolution-webinar-2026",
+      "format": "Live Webinar",
+      "cmsState": {
+        "createdBy": "admin@quantumveda",
+        "lastModified": "2026-10-15T02:26:02.432Z",
+        "status": "Published"
+      },
+      "posterImage": "https://iili.io/nVTeiKb.md.jpg",
+      "title": "Mission Vikram Guest Lecture Series: The Gaia Revolution",
+      "capacity": 100,
+      "isAlias": true,
+      "isFree": false,
+      "speaker": "Co-Chairperson of IVDA",
+      "aliasOf": "ev-gaia-revolution-webinar-2026",
+      "location": "Google Meet",
+      "id": "evt_gaia_revolution_2026",
+      "seatsSold": 1,
+      "publicMetadata": {
+        "date": "2026-10-15T16:00",
+        "summary": "Join our exclusive guest lecture series uncovering the newest view of the Milky Way Galaxy. Register only at INR 39/-",
+        "speaker": "Co-Chairperson of IVDA",
+        "format": "Live Webinar",
+        "location": "Google Meet",
+        "posterImage": "https://iili.io/nVTeiKb.md.jpg",
+        "title": "Mission Vikram Guest Lecture Series: The Gaia Revolution"
+      },
+      "pricing": {
+        "cost": 39,
+        "isFree": false,
+        "showSoldOut": true,
+        "currency": "INR",
+        "showCapacity": true,
+        "seatsSold": 1,
+        "capacity": 100
+      },
+      "updatedAt": "2026-10-29T12:25:45.752Z"
+    },
+    {
+      "_docId": "evt_gravity_2025",
+      "id": "evt_gravity_2025",
+      "publicMetadata": {
+        "title": "Gravity",
+        "summary": "A journey through Newtonian gravity, Einstein's relativity, gravitational waves, and their importance in astrophysics.",
+        "date": "2025-11-02",
+        "format": "Live webinar",
+        "speaker": "Professor To Be Announced",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "date": "2025-11-02",
+      "summary": "A journey through Newtonian gravity, Einstein's relativity, gravitational waves, and their importance in astrophysics.",
+      "image": "",
+      "cost": 39,
+      "format": "Live webinar",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-10T11:09:07.203Z"
+      },
+      "posterImage": "",
+      "title": "Gravity",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Professor To Be Announced",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      }
+    },
+    {
+      "_docId": "evt_green_rocket_era_2025",
+      "id": "evt_green_rocket_era_2025",
+      "publicMetadata": {
+        "title": "The Green Rocket Era: Sustainable Rocket Propulsion",
+        "summary": "Exploring environmentally sustainable rocket propulsion technologies, green propellants, and the future of eco-friendly spaceflight.",
+        "date": "2025-03-26",
+        "format": "Live webinar",
+        "speaker": "Dr. Shelly Biswas (BIT Mesra)",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      },
+      "date": "2025-03-26",
+      "summary": "Exploring environmentally sustainable rocket propulsion technologies, green propellants, and the future of eco-friendly spaceflight.",
+      "image": "",
+      "cost": 39,
+      "format": "Live webinar",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-29T10:45:18.166Z"
+      },
+      "posterImage": "",
+      "title": "The Green Rocket Era: Sustainable Rocket Propulsion",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Dr. Shelly Biswas (BIT Mesra)",
+      "location": "Online",
+      "seatsSold": 0,
+      "updatedAt": "2026-10-29T10:45:18.166Z"
+    },
+    {
+      "_docId": "evt_milky_way_galaxy_2025",
+      "id": "evt_milky_way_galaxy_2025",
+      "publicMetadata": {
+        "title": "Galaxies and Our Home - The Milky Way Galaxy",
+        "summary": "An exploration of galaxies with a special focus on the structure, history, and future of our Milky Way Galaxy.",
+        "date": "2025-11-23",
+        "format": "Live webinar",
+        "speaker": "Professor To Be Announced",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      },
+      "date": "2025-11-23",
+      "summary": "An exploration of galaxies with a special focus on the structure, history, and future of our Milky Way Galaxy.",
+      "image": "",
+      "cost": 39,
+      "format": "Live webinar",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-29T10:45:18.294Z"
+      },
+      "posterImage": "",
+      "title": "Galaxies and Our Home - The Milky Way Galaxy",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Professor To Be Announced",
+      "location": "Online",
+      "seatsSold": 0,
+      "updatedAt": "2026-10-29T10:45:18.294Z"
+    },
+    {
+      "_docId": "evt_quantum_applications_aerospace_2025",
+      "id": "evt_quantum_applications_aerospace_2025",
+      "publicMetadata": {
+        "title": "Quantum Applications in Aerospace",
+        "summary": "Understanding how quantum technologies are transforming navigation, sensing, communication, and aerospace research.",
+        "date": "2025-04-09",
+        "format": "Live webinar",
+        "speaker": "Elangovan Rajagopalan",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      },
+      "date": "2025-04-09",
+      "summary": "Understanding how quantum technologies are transforming navigation, sensing, communication, and aerospace research.",
+      "image": "",
+      "cost": 39,
+      "format": "Live webinar",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-29T10:45:18.412Z"
+      },
+      "posterImage": "",
+      "title": "Quantum Applications in Aerospace",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Elangovan Rajagopalan",
+      "location": "Online",
+      "seatsSold": 0,
+      "updatedAt": "2026-10-29T10:45:18.412Z"
+    },
+    {
+      "_docId": "evt_stars_life_cycle_2025",
+      "id": "evt_stars_life_cycle_2025",
+      "publicMetadata": {
+        "title": "Stars and Their Lifecycle",
+        "summary": "Understand how stars form, evolve, and end their lives as white dwarfs, neutron stars, or black holes.",
+        "date": "2025-11-16",
+        "format": "Live webinar",
+        "speaker": "Professor To Be Announced",
+        "location": "Online",
+        "posterImage": ""
+      },
+      "pricing": {
+        "currency": "INR",
+        "isFree": false,
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 39
+      },
+      "date": "2025-11-16",
+      "summary": "Understand how stars form, evolve, and end their lives as white dwarfs, neutron stars, or black holes.",
+      "image": "",
+      "cost": 39,
+      "format": "Live webinar",
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-29T10:45:18.519Z"
+      },
+      "posterImage": "",
+      "title": "Stars and Their Lifecycle",
+      "capacity": 100,
+      "isFree": false,
+      "speaker": "Professor To Be Announced",
+      "location": "Online",
+      "seatsSold": 0,
+      "updatedAt": "2026-10-29T10:45:18.519Z"
+    },
+    {
+      "_docId": "evt_unsteady_aerodynamics_2025",
+      "id": "evt_unsteady_aerodynamics_2025",
+      "date": "2025-03-15",
+      "summary": "An introduction to unsteady aerodynamic phenomena, flow behavior, and their applications in modern aerospace engineering.",
+      "image": "",
+      "cost": 0,
+      "format": "Live webinar",
+      "posterImage": "",
+      "capacity": 100,
+      "isFree": true,
+      "speaker": "Dr. Sudip Das (BIT Mesra)",
+      "location": "Online",
+      "seatsSold": 0,
+      "pricing": {
+        "currency": "INR",
+        "capacity": 100,
+        "seatsSold": 0,
+        "showCapacity": true,
+        "showSoldOut": true,
+        "cost": 0,
+        "isFree": true
+      },
+      "cmsState": {
+        "status": "Published",
+        "createdBy": "admin_uid",
+        "lastModified": "2026-10-29T10:45:18.613Z"
+      },
+      "title": "Unsteady Aerodynamics: Fundamentals & Aerospace Applications",
+      "publicMetadata": {
+        "summary": "An introduction to unsteady aerodynamic phenomena, flow behavior, and their applications in modern aerospace engineering.",
+        "date": "2025-03-15",
+        "format": "Live webinar",
+        "speaker": "Dr. Sudip Das (BIT Mesra)",
+        "location": "Online",
+        "posterImage": "",
+        "title": "Unsteady Aerodynamics: Fundamentals & Aerospace Applications"
+      },
+      "updatedAt": "2026-10-29T10:45:18.613Z"
+    }
+  ],
+  "events_private": [
+    {
+      "_docId": "ev-gaia-revolution-webinar-2026",
+      "eventId": "ev-gaia-revolution-webinar-2026",
+      "meetingUrl": "https://meet.google.com/brb-oqda-pmw",
+      "meetingNoteFallback": true,
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access. Note: Join the meet with the registered name and email only!",
+      "communityUrl": "",
+      "communityNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "recordingNoteFallback": false,
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "resources": [],
+      "resourcesNoteFallback": false,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "gatedContent": {
+        "meetingUrl": "https://meet.google.com/brb-oqda-pmw",
+        "meetingNoteFallback": true,
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access. Note: Join the meet with the registered name and email only!",
+        "communityUrl": "",
+        "communityNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "recordingNoteFallback": false,
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "resources": [],
+        "resourcesNoteFallback": false,
+        "resourcesNote": "Session slides and materials will be provided during the event."
+      }
+    },
+    {
+      "_docId": "ev-test-01",
+      "eventId": "ev-test-01",
+      "resourcesNoteFallback": false,
+      "communityUrl": "",
+      "resources": [],
+      "meetingNoteFallback": true,
+      "recordingNoteFallback": false,
+      "meetingUrl": "",
+      "gatedContent": {
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access for test session.",
+        "communityUrl": "",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link for test session verification.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "resources": [],
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "meetingUrl": "",
+        "communityNoteFallback": false
+      },
+      "communityNote": "Community access for test session.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link for test session verification.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "ev-test-gen",
+      "eventId": "ev-test-gen",
+      "resourcesNoteFallback": false,
+      "communityUrl": "",
+      "resources": [],
+      "meetingNoteFallback": true,
+      "recordingNoteFallback": false,
+      "meetingUrl": "",
+      "gatedContent": {
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access for test session.",
+        "communityUrl": "",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link for test session verification.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "resources": [],
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "meetingUrl": "",
+        "communityNoteFallback": false
+      },
+      "communityNote": "Community access for test session.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link for test session verification.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_black_holes_2025",
+      "eventId": "evt_black_holes_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "resourcesNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "meetingNoteFallback": true,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "recordingNoteFallback": false,
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": "",
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "communityNoteFallback": false
+      },
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_1",
+      "eventId": "evt_earth_space_science_101_lecture_1",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "resourcesNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "meetingNoteFallback": true,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "recordingNoteFallback": false,
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": "",
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "communityNoteFallback": false
+      },
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_2",
+      "eventId": "evt_earth_space_science_101_lecture_2",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "resourcesNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "meetingNoteFallback": true,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "recordingNoteFallback": false,
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": "",
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "communityNoteFallback": false
+      },
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_3",
+      "eventId": "evt_earth_space_science_101_lecture_3",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "resourcesNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "meetingNoteFallback": true,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "recordingNoteFallback": false,
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": "",
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "communityNoteFallback": false
+      },
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_earth_space_science_101_lecture_4",
+      "eventId": "evt_earth_space_science_101_lecture_4",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "resourcesNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "meetingNoteFallback": true,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "recordingNoteFallback": false,
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": "",
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "communityNoteFallback": false
+      },
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_gaia_revolution_2026",
+      "eventId": "evt_gaia_revolution_2026",
+      "resourcesNoteFallback": false,
+      "canonicalId": "ev-gaia-revolution-webinar-2026",
+      "communityUrl": "",
+      "resources": [],
+      "meetingNoteFallback": true,
+      "recordingNoteFallback": false,
+      "meetingUrl": "https://meet.google.com/brb-oqda-pmw",
+      "gatedContent": {
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "communityUrl": "",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access. Note: Join the meet with the registered name and email only!",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "resources": [],
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "meetingUrl": "https://meet.google.com/brb-oqda-pmw",
+        "communityNoteFallback": false
+      },
+      "isAlias": true,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access. Note: Join the meet with the registered name and email only!",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "aliasOf": "ev-gaia-revolution-webinar-2026",
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_gravity_2025",
+      "eventId": "evt_gravity_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "resourcesNoteFallback": false,
+      "communityNote": "Community access will be provided prior to the event.",
+      "recordingUrl": "",
+      "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+      "recordingNote": "Recording will be processed and available after the session concludes.",
+      "meetingNoteFallback": true,
+      "resourcesNote": "Session slides and materials will be provided during the event.",
+      "recordingNoteFallback": false,
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": "",
+        "resourcesNoteFallback": false,
+        "communityNote": "Community access will be provided prior to the event.",
+        "recordingUrl": "",
+        "meetingNote": "Meeting link will be added here well before the event starts. You will have early access.",
+        "recordingNote": "Recording will be processed and available after the session concludes.",
+        "meetingNoteFallback": true,
+        "resourcesNote": "Session slides and materials will be provided during the event.",
+        "recordingNoteFallback": false,
+        "communityNoteFallback": false
+      },
+      "communityNoteFallback": false
+    },
+    {
+      "_docId": "evt_green_rocket_era_2025",
+      "eventId": "evt_green_rocket_era_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": ""
+      }
+    },
+    {
+      "_docId": "evt_milky_way_galaxy_2025",
+      "eventId": "evt_milky_way_galaxy_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": ""
+      }
+    },
+    {
+      "_docId": "evt_quantum_applications_aerospace_2025",
+      "eventId": "evt_quantum_applications_aerospace_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": ""
+      }
+    },
+    {
+      "_docId": "evt_stars_life_cycle_2025",
+      "eventId": "evt_stars_life_cycle_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": ""
+      }
+    },
+    {
+      "_docId": "evt_unsteady_aerodynamics_2025",
+      "eventId": "evt_unsteady_aerodynamics_2025",
+      "communityUrl": "",
+      "resources": [],
+      "meetingUrl": "",
+      "gatedContent": {
+        "communityUrl": "",
+        "resources": [],
+        "meetingUrl": ""
+      }
+    }
+  ],
+  "purchases": [
+    {
+      "_docId": "free_ev-test-01_4RQ4XAmQ_1791633010542",
+      "eventId": "ev-test-01",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "itemName": "Registration for Testing The CMS For Event",
+      "itemType": "event",
+      "orderId": "free_ev-test-01_4RQ4XAmQ_1791633010542",
+      "paymentId": "plan_unlocked",
+      "purchasedAt": "2026-10-10T11:50:10.542Z",
+      "id": "free_ev-test-01_4RQ4XAmQ_1791633010542",
+      "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+      "status": "completed",
+      "customer": {
+        "contact": "+919265210412",
+        "name": "Aashish Mishra",
+        "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+        "email": "aashishmishra9265@gmail.com"
+      }
+    },
+    {
+      "_docId": "free_ev-test-01_OL7c0Df8_1791636379648",
+      "eventId": "ev-test-01",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "itemName": "Registration for Testing The CMS For Event",
+      "itemType": "event",
+      "orderId": "free_ev-test-01_OL7c0Df8_1791636379648",
+      "paymentId": "free",
+      "purchasedAt": "2026-10-10T12:46:19.648Z",
+      "id": "free_ev-test-01_OL7c0Df8_1791636379648",
+      "userId": "OL7c0Df8WCTNd0EmXQJ8NEUqcxd2",
+      "status": "completed",
+      "customer": {
+        "contact": "",
+        "name": "Viren Kushwaha",
+        "userId": "OL7c0Df8WCTNd0EmXQJ8NEUqcxd2",
+        "email": "virenkushwaha910@gmail.com"
+      }
+    },
+    {
+      "_docId": "free_ev-test-01_Wjgs31W3_1791629199445",
+      "eventId": "ev-test-01",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "itemName": "Registration for Testing The CMS For Event",
+      "itemType": "event",
+      "orderId": "free_ev-test-01_Wjgs31W3_1791629199445",
+      "paymentId": "free",
+      "purchasedAt": "2026-10-10T10:46:39.445Z",
+      "id": "free_ev-test-01_Wjgs31W3_1791629199445",
+      "userId": "Wjgs31W3gRUGtc3KbUf37suhGPi1",
+      "status": "completed",
+      "customer": {
+        "contact": "",
+        "name": "Ayush Kumar",
+        "userId": "Wjgs31W3gRUGtc3KbUf37suhGPi1",
+        "email": "akumarcbr563@gmail.com"
+      }
+    },
+    {
+      "_docId": "free_ev-test-01_r6EnDRyK_1791653612444",
+      "eventId": "ev-test-01",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "itemName": "Registration for Testing The CMS For Event",
+      "itemType": "event",
+      "orderId": "free_ev-test-01_r6EnDRyK_1791653612444",
+      "paymentId": "free",
+      "purchasedAt": "2026-10-10T17:33:32.444Z",
+      "id": "free_ev-test-01_r6EnDRyK_1791653612444",
+      "userId": "r6EnDRyKTEO4cFW55ScRd6wNeL22",
+      "status": "completed",
+      "customer": {
+        "contact": "",
+        "name": "Kartiktopwal",
+        "userId": "r6EnDRyKTEO4cFW55ScRd6wNeL22",
+        "email": "kartiktopwal007@gmail.com"
+      }
+    },
+    {
+      "_docId": "free_ev-test-gen_Wjgs31W3_1791626519155",
+      "eventId": "ev-test-gen",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "itemName": "Registration for Testing Event management",
+      "itemType": "event",
+      "orderId": "free_ev-test-gen_Wjgs31W3_1791626519155",
+      "paymentId": "free",
+      "purchasedAt": "2026-10-10T10:01:59.155Z",
+      "id": "free_ev-test-gen_Wjgs31W3_1791626519155",
+      "userId": "Wjgs31W3gRUGtc3KbUf37suhGPi1",
+      "status": "completed",
+      "customer": {
+        "contact": "",
+        "name": "Ayush Kumar",
+        "userId": "Wjgs31W3gRUGtc3KbUf37suhGPi1",
+        "email": "akumarcbr563@gmail.com"
+      }
+    },
+    {
+      "_docId": "free_ev-test-gen_nLN5LFol_1791616171277",
+      "orderId": "free_ev-test-gen_nLN5LFol_1791616171277",
+      "paymentId": "free",
+      "userId": "nLN5LFolI1P8T0Pzt6RZLgsc2FE3",
+      "eventId": "ev-test-gen",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-10T07:09:31.277Z",
+      "itemType": "event",
+      "itemName": "Registration for Testing Event management",
+      "id": "free_ev-test-gen_nLN5LFol_1791616171277",
+      "customer": {
+        "contact": "",
+        "name": "Quantum Veda Lead",
+        "userId": "nLN5LFolI1P8T0Pzt6RZLgsc2FE3",
+        "email": "lead@quantumveda.in"
+      }
+    },
+    {
+      "_docId": "free_order_ev-test-gen_1791601063847",
+      "orderId": "free_order_ev-test-gen_1791601063847",
+      "paymentId": "free",
+      "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+      "eventId": "ev-test-gen",
+      "itemType": "event",
+      "itemName": "Testing Event management",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-10T02:59:15.452Z",
+      "id": "free_order_ev-test-gen_1791601063847",
+      "customer": {
+        "contact": "",
+        "name": "Quantum Veda Lead",
+        "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+        "email": "lead@quantumveda.in"
+      }
+    },
+    {
+      "_docId": "free_order_ev-test-gen_1791601149985",
+      "orderId": "free_order_ev-test-gen_1791601149985",
+      "paymentId": "free",
+      "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+      "eventId": "ev-test-gen",
+      "itemType": "event",
+      "itemName": "Testing Event management",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-10T02:59:16.335Z",
+      "id": "free_order_ev-test-gen_1791601149985",
+      "customer": {
+        "contact": "",
+        "name": "Quantum Veda Lead",
+        "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+        "email": "lead@quantumveda.in"
+      }
+    },
+    {
+      "_docId": "free_order_ev-test-gen_1791603001692",
+      "orderId": "free_order_ev-test-gen_1791603001692",
+      "paymentId": "free",
+      "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+      "eventId": "ev-test-gen",
+      "itemType": "event",
+      "itemName": "Testing Event management",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-10T03:30:08.534Z",
+      "id": "free_order_ev-test-gen_1791603001692",
+      "customer": {
+        "contact": "",
+        "name": "Quantum Veda Lead",
+        "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+        "email": "lead@quantumveda.in"
+      }
+    },
+    {
+      "_docId": "order_TluMMInanUHd6r",
+      "orderId": "order_TluMMInanUHd6r",
+      "paymentId": "pay_TluMchDOWTVRHF",
+      "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+      "itemType": "event",
+      "itemName": "MISSION VIKRAM GUEST LECTURE SERIES: The Gaia Revolution",
+      "financials": {
+        "amountPaid": 1,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-09T18:27:02.920Z",
+      "eventId": "ev-gaia-revolution-webinar-2026",
+      "amount": 1,
+      "aliasEventId": "evt_gaia_revolution_2026",
+      "id": "order_TluMMInanUHd6r",
+      "customer": {
+        "contact": "+919265210412",
+        "name": "Aashish Mishra",
+        "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+        "email": "aashishmishra9265@gmail.com"
+      }
+    },
+    {
+      "_docId": "order_TluQ3mfZPegwOy",
+      "orderId": "order_TluQ3mfZPegwOy",
+      "paymentId": "pay_TluQ7CMPLEqpB1",
+      "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+      "itemType": "plan",
+      "financials": {
+        "amountPaid": 1,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-09T18:30:15.871Z",
+      "canonicalPlanId": "builder_no_kit",
+      "amount": 1,
+      "itemName": "Mission Vikram: Builder Program (Digital Track)",
+      "trackId": "builder",
+      "planId": "builder_no_kit",
+      "id": "order_TluQ3mfZPegwOy",
+      "legacyPlanId": "fellowship",
+      "customer": {
+        "contact": "+919265210412",
+        "name": "Aashish Mishra",
+        "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+        "email": "aashishmishra9265@gmail.com"
+      }
+    },
+    {
+      "_docId": "order_TlucTdhiS1VLpK",
+      "orderId": "order_TlucTdhiS1VLpK",
+      "paymentId": "pay_Tlud9LXVuqufFa",
+      "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+      "itemType": "plan",
+      "financials": {
+        "amountPaid": 1,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-09T18:42:30.088Z",
+      "canonicalPlanId": "builder_no_kit",
+      "amount": 1,
+      "itemName": "Mission Vikram: Builder Program (Digital Track)",
+      "trackId": "builder",
+      "planId": "builder_no_kit",
+      "id": "order_TlucTdhiS1VLpK",
+      "legacyPlanId": "fellowship",
+      "customer": {
+        "contact": "+919265210412",
+        "name": "Aashish Mishra",
+        "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+        "email": "aashishmishra9265@gmail.com"
+      }
+    },
+    {
+      "_docId": "order_Tm3H6tvBzaJGHL",
+      "orderId": "order_Tm3H6tvBzaJGHL",
+      "paymentId": "pay_Tm3HibsFvKIhM5",
+      "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+      "itemType": "plan",
+      "planId": "learners",
+      "itemName": "Mission Vikram: Learners Program",
+      "financials": {
+        "amountPaid": 1,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-10T03:10:41.308Z",
+      "canonicalPlanId": "learners",
+      "amount": 1,
+      "trackId": "learners",
+      "id": "order_Tm3H6tvBzaJGHL",
+      "customer": {
+        "contact": "",
+        "name": "Quantum Veda Lead",
+        "userId": "HlIMMOXKvHQVbha00XMyROHez8I2",
+        "email": "lead@quantumveda.in"
+      }
+    },
+    {
+      "_docId": "order_TmD9lmQBwmPczw",
+      "orderId": "order_TmD9lmQBwmPczw",
+      "paymentId": "pay_TmD9q2NQ39Co0A",
+      "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2",
+      "itemType": "plan",
+      "planId": "innovators",
+      "financials": {
+        "amountPaid": 1,
+        "currency": "INR"
+      },
+      "status": "completed",
+      "purchasedAt": "2026-10-10T12:50:03.069Z",
+      "id": "order_TmD9lmQBwmPczw",
+      "canonicalPlanId": "innovators",
+      "eventId": "",
+      "amount": 1,
+      "itemName": "Mission Vikram: Innovators Program",
+      "trackId": "innovators",
+      "customer": {
+        "email": "aashishmishra9265@gmail.com",
+        "contact": "+919265210412",
+        "name": "Aashish Mishra",
+        "userId": "4RQ4XAmQolZgj63UoDnkE6fkImY2"
+      }
+    },
+    {
+      "_docId": "order_test_failed_999",
+      "orderId": "order_test_failed_999",
+      "paymentId": "pay_test_failed_999",
+      "userId": "user_test_failed_999",
+      "status": "failed",
+      "financials": {
+        "amountPaid": 0,
+        "currency": "INR"
+      },
+      "id": "order_test_failed_999",
+      "customer": {
+        "contact": "+919999999999",
+        "email": "test@example.com",
+        "name": "Test User",
+        "userId": "user_test_failed_999"
+      },
+      "failureDetails": {
+        "reconciliationNotice": "If funds were debited, your issuing bank and Razorpay will automatically reverse and refund within 5 to 7 business days.",
+        "reason": "payment_failed",
+        "code": "BAD_REQUEST_ERROR",
+        "description": "Payment was declined by bank",
+        "step": "payment_authorization",
+        "failedAt": "2026-10-29T12:25:49.104Z"
+      },
+      "updatedAt": "2026-10-29T12:25:49.105Z"
+    },
+    {
+      "_docId": "order_test_processed_888",
+      "orderId": "order_test_processed_888",
+      "paymentId": "pay_test_processed_888",
+      "refundDetails": {
+        "createdAt": "2024-10-15T13:46:40.000Z",
+        "amount": 499,
+        "notes": {
+          "orderId": "order_test_processed_888"
+        },
+        "processedAt": "2024-10-15T13:48:20.000Z",
+        "currency": "INR",
+        "arn": "ARN123456789",
+        "refundId": "rfnd_test_processed_888",
+        "speed": "normal",
+        "status": "processed"
+      },
+      "status": "refunded",
+      "financials": {
+        "amountPaid": 499,
+        "currency": "INR"
+      },
+      "amount": 499,
+      "id": "order_test_processed_888",
+      "userId": "ZyRa7iEUZGWm104CRtkL4AYt6Ua2",
+      "customer": {
+        "contact": "+919999999999",
+        "name": "Test Cadet",
+        "userId": "ZyRa7iEUZGWm104CRtkL4AYt6Ua2",
+        "email": "test.cadet@quantumveda.in"
+      },
+      "updatedAt": "2026-10-29T12:25:49.609Z"
+    }
+  ],
+  "_admin_credentials": [
+    {
+      "_docId": "master",
+      "salt": "043dca7de48449f967a1d8e8bfd31470",
+      "digest": "sha512",
+      "hash": "ec3accd343fd8e5ff27486e8e5804d5eb1d1ccd5dec740e157504c097cfbd81250e159b23551244c0683be99de7cab36e20e1ec5ce3e246fde732f913087a593",
+      "iterations": 100000,
+      "slug": "qv-adm-S1Lb75OQRtC4FH8nlg5AUfS",
+      "updatedAt": "2026-10-28T13:07:28.477Z",
+      "username": "adm_76310744fcfe7685"
+    }
+  ]
+}

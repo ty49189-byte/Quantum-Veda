@@ -1,0 +1,14 @@
+{
+  "name": "quantum-veda-root",
+  "version": "1.0.0",
+  "scripts": {
+    "test:client-e2e": "node --experimental-strip-types scripts/test-client-services-e2e.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "firebase-admin": "^13.10.0",
+    "firebase-tools": "^15.32.1",
+    "razorpay": "^2.9.8"
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pragyaan-01",
+    "slug": "pragyaan-01",
+    "title": "Mission PRAGYAAN",
+    "category": "Satellite Engineering & Development Program",
+    "status": "PROTOTYPE",
+    "summary": "A comprehensive Satellite Engineering & Development Program providing hands-on student-driven CubeSat design, telemetry, avionics, and orbital mission operations.",
+    "detail": "Mission PRAGYAAN is THE QUANTUM VEDA's student-driven CubeSat and satellite engineering program. It provides hands-on experience in satellite systems, embedded telemetry, attitude sensing, communications, power systems, and mission operations. Key areas: On-board Computing, Telemetry, Attitude Sensing, Position & Nav, Electrical Power, Data Acquisition, and Ground Station Monitoring.",
+    "progress": 20,
+    "researchFocus": "Avionics, Telemetry, Navigation, Mission Operations",
+    "milestones": [
+      "Concept",
+      "Subsystem Development",
+      "Integration",
+      "Testing"
+    ],
+    "metrics": [
+      "Modular subsystem design",
+      "Technology demonstrator"
+    ],
+    "image": "/images/projects/pragyaan-01.jpg"
+  },
+  {
+    "id": "project-vayusat-1",
+    "slug": "vayusat-1",
+    "title": "VAYUSAT-1",
+    "category": "Rocket Systems",
+    "status": "Development",
+    "summary": "A student-developed, budget-oriented atmospheric rocket designed to demonstrate practical rocket systems and aerospace engineering.",
+    "detail": "VAYUSAT-1 is a student-developed atmospheric rocket project focused on making practical rocketry more accessible to educational institutions. The vehicle is designed around a solid-propellant propulsion system, an avionics bay for onboard instrumentation, and a recovery system. The project aims to provide a comparatively affordable platform through which students can experience and observe real aerospace engineering concepts in a controlled demonstration environment. The avionics bay is nearly ready and the propulsion system has already undergone an initial test. Final vehicle construction is planned to begin around October 2026, followed by integration and testing through 2027.",
+    "progress": 30,
+    "researchFocus": "Rocket systems integration, avionics, atmospheric flight instrumentation, recovery systems, and educational rocketry.",
+    "milestones": [
+      "Avionics bay nearing completion",
+      "Initial propulsion-system test completed",
+      "Finalize airframe design and construction",
+      "Integrate avionics, propulsion, and recovery subsystems",
+      "Begin final construction around October 2026",
+      "Complete integrated testing through 2027"
+    ],
+    "metrics": [
+      "Student-developed aerospace project",
+      "Budget-oriented educational platform",
+      "Avionics and recovery systems integrated into the vehicle",
+      "Target completion and testing period: 2027"
+    ],
+    "image": "/images/projects/vayusat-diagram.jpg"
+  },
+  {
+    "id": "project-vayu-CORE",
+    "slug": "vayu-CORE",
+    "title": "VAYU-CORE Flight Avionics",
+    "category": "Avionics Systems",
+    "status": "Advanced Prototype",
+    "summary": "A compact modular flight-computer system designed as the onboard electronic intelligence and data-recording unit for VAYUSAT-1.",
+    "detail": "VAYU-CUBE is Quantum Veda's compact modular avionics platform developed for onboard sensing, flight-data acquisition, timing, and data logging. The system uses a stacked zero-PCB design that integrates sensors, a microcontroller, power management, and onboard storage into a compact flight-computer assembly. The prototype unit has been assembled and tested, while the final integrated system is nearing completion. Designed as a compact, CubeSat-inspired avionics form factor, VAYU-CUBE is intended to serve as the electronic data and instrumentation core of the rocket while providing a foundation for future aerospace electronics projects.",
+    "progress": 65,
+    "researchFocus": "Embedded avionics, sensor integration, flight-data acquisition, onboard data logging, power management, and compact aerospace electronics.",
+    "milestones": [
+      "Initial avionics design completed",
+      "Prototype stack assembled",
+      "Sensor and data-logging systems tested",
+      "Compact mechanical stack developed",
+      "Final avionics integration nearing completion",
+      "Integration with VAYUSAT-1 planned"
+    ],
+    "metrics": [
+      "Prototype system operational",
+      "Modular zero-PCB design",
+      "Multi-sensor flight instrumentation",
+      "Onboard data-storage capability",
+      "Final-system completion target: 2026"
+    ]
+  },
+  {
+    "id": "project-agni",
+    "slug": "agni",
+    "title": "AGNI Rocket Motor",
+    "category": "Propulsion",
+    "status": "Tested Prototype",
+    "summary": "A student-developed solid-propellant rocket motor project focused on developing and experimentally evaluating a compact propulsion system.",
+    "detail": "AGNI is Quantum Veda's rocket propulsion development program focused on the research and experimental evaluation of a solid-propellant rocket motor. The motor has completed an initial test and demonstrated a flight reaching approximately 400–500 metres in the associated test vehicle. The project is now focused on continued engineering evaluation, documentation, reliability assessment, and integration planning for future aerospace projects.",
+    "progress": 90,
+    "researchFocus": "Rocket propulsion research, motor performance evaluation, propulsion-system testing, reliability, and aerospace systems integration.",
+    "milestones": [
+      "Initial motor development completed",
+      "First experimental test completed",
+      "Flight demonstration conducted",
+      "Performance data collected",
+      "Further engineering evaluation underway",
+      "Future integration with rocket systems"
+    ],
+    "metrics": [
+      "Initial flight demonstration completed",
+      "Approximate demonstrated altitude: 400–500 m",
+      "One successful experimental test completed",
+      "Current development progress: 90%"
+    ],
+    "image": "/images/projects/agni-r1-test.jpg"
+  }
+]
